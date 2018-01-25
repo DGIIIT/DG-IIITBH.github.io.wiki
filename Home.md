@@ -11,8 +11,9 @@ All the communications are done through
 * [Facebook page](https://m.facebook.com/DG-Community-IIIT-Bhagalpur-177777156160101).
 
 ## Culture:
-We believe in equality
-We appreciate your support even if you think you did small part
+* We believe in equality
+* We always welcome you
+* We appreciate your support even if you think you did small part
 
 # Proposal
 
