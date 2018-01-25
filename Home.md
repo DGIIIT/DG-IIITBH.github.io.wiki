@@ -3,7 +3,9 @@
 ![Logo](https://github.com/DG-IIITBH/DG-IIITBH.github.io/blob/master/img/logo.svg)
 ## Community Demographics:
 Currently the members of group are students of IIIT Bhagalpur inclusive of Computer science and Electronics branches.
-
+* Saichethan Reddy > Author, Founder.
+* Pritam Pal > Co-Founder.
+* Anuranjan > Co-Founder.
 ## Communication:
 All the communications are done through 
 * [IRC(Internet Relay Chat](https://matrix.to/#/#DG_Community:matrix.org)
@@ -18,7 +20,7 @@ All the communications are done through
 # Proposal
 
 ## Community Demographics:
-Engineering college student in Bhagalpur
+* [IIIT Bhagalpur](http://iiitbh.ac.in)
 
 ## Goal
 * Workshops
