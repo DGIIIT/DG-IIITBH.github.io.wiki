@@ -3,7 +3,7 @@
 ![Logo](https://github.com/DG-IIITBH/DG-IIITBH.github.io/blob/master/img/logo.svg)
 ## Inception
 02 January 2018
-## Why
+## Reason
 Bhagalpur is a technically very backward region and IIIT Bhagalpur is a newly established institute so, to improve skills and for exposure we started this club. 
 ## Community Demographics:
 Currently the members of group are students of IIIT Bhagalpur inclusive of Computer science and Electronics branches.
