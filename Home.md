@@ -5,7 +5,10 @@
 Currently the members of group are students of IIIT Bhagalpur inclusive of Computer science and Electronics branches.
 
 ## Communication:
-All the communications are done through IRC(Internet Relay Chat), [Whatsapp group](https://chat.whatsapp.com/H3unAYVx1aO6CRJ6W27iAr), [Facebook page](https://m.facebook.com/DG-Community-IIIT-Bhagalpur-177777156160101).
+All the communications are done through 
+* IRC(Internet Relay Chat)
+* [Whatsapp group](https://chat.whatsapp.com/H3unAYVx1aO6CRJ6W27iAr) 
+* [Facebook page](https://m.facebook.com/DG-Community-IIIT-Bhagalpur-177777156160101).
 
 ## Culture:
 We believe in equality
