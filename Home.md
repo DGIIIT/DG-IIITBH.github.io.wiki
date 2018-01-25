@@ -1,5 +1,5 @@
 # Summary
-[Saichethan Reddy](https://github.com/Saichethan) an Undergraduate student of [IIIT Bhagalpur](http://iiitbh.ac.in) started an organization called  [DG Community : IIIT Bhagalpur](https://github.com/DG-IIITBH) to get people together who share common struggles 
+[Saichethan Reddy](https://github.com/Saichethan) along with two other  Undergraduate students of [IIIT Bhagalpur](http://iiitbh.ac.in) started an organization called  [DG Community : IIIT Bhagalpur](https://github.com/DG-IIITBH) to get people together who share common struggles 
 ![Logo](https://github.com/DG-IIITBH/DG-IIITBH.github.io/blob/master/img/logo.svg)
 ## Community Demographics:
 Currently the members of group are students of IIIT Bhagalpur inclusive of Computer science and Electronics branches.
