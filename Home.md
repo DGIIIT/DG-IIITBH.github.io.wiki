@@ -6,7 +6,7 @@ Currently the members of group are students of IIIT Bhagalpur inclusive of Compu
 
 ## Communication:
 All the communications are done through 
-* IRC(Internet Relay Chat)
+* [IRC(Internet Relay Chat](https://matrix.to/#/#DG_Community:matrix.org)
 * [Whatsapp group](https://chat.whatsapp.com/H3unAYVx1aO6CRJ6W27iAr) 
 * [Facebook page](https://m.facebook.com/DG-Community-IIIT-Bhagalpur-177777156160101).
 
